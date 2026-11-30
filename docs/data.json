@@ -1,7 +1,7 @@
 {
   "meta": {
-    "patchVersion": "13.1",
-    "generatedAt": "2026-11-19T02:41:00.948Z"
+    "patchVersion": "13.2",
+    "generatedAt": "2026-11-30T16:05:42.788Z"
   },
   "items": {
     "Kitchen Knife": {
@@ -12301,7 +12301,7 @@
       "stats": {
         "attackPower": 10,
         "defense": 20,
-        "penetrationDefense": 10
+        "penetrationDefense": 8
       },
       "uniqueStats": {},
       "statsByLv": {
@@ -13130,7 +13130,7 @@
         "attackPower": 10,
         "defense": 20,
         "cooldownReduction": 10,
-        "penetrationDefense": 12
+        "penetrationDefense": 10
       },
       "uniqueStats": {},
       "statsByLv": {
@@ -14086,7 +14086,7 @@
       "initialCount": 1,
       "weaponType": "",
       "stats": {
-        "attackPower": 25,
+        "attackPower": 24,
         "attackSpeedRatio": 0.18,
         "criticalStrikeChance": 0.24
       },
@@ -14187,7 +14187,7 @@
       "initialCount": 1,
       "weaponType": "",
       "stats": {
-        "skillAmp": 55,
+        "skillAmp": 50,
         "cooldownReduction": 10
       },
       "uniqueStats": {},
@@ -16481,7 +16481,7 @@
       "initialCount": 1,
       "weaponType": "",
       "stats": {
-        "attackPower": 25,
+        "attackPower": 24,
         "attackSpeedRatio": 0.22,
         "criticalStrikeChance": 0.35
       },
@@ -18957,7 +18957,7 @@
       "base": {
         "maxHp": 970,
         "attackPower": 32,
-        "defense": 51,
+        "defense": 53,
         "hpRegen": 1.8,
         "attackSpeed": 0.14,
         "moveSpeed": 3.6
@@ -19805,7 +19805,7 @@
         "Arcana"
       ],
       "base": {
-        "maxHp": 880,
+        "maxHp": 930,
         "attackPower": 34,
         "defense": 52,
         "hpRegen": 0.8,
@@ -20511,13 +20511,13 @@
       "base": {
         "maxHp": 930,
         "attackPower": 42,
-        "defense": 52,
+        "defense": 50,
         "hpRegen": 1.1,
         "attackSpeed": 0.14,
         "moveSpeed": 3.45
       },
       "growth": {
-        "maxHp": 76,
+        "maxHp": 74,
         "attackPower": 4.3,
         "defense": 2.8,
         "hpRegen": 0.06,
@@ -20838,6 +20838,32 @@
       "image": "images/characters/Seres.png",
       "adaptiveStatByMastery": {
         "TwoHandSword": "skillAmp"
+      }
+    },
+    "Meissa": {
+      "code": 92,
+      "nameKo": "메이사",
+      "masteries": [
+        "Bow"
+      ],
+      "base": {
+        "maxHp": 930,
+        "attackPower": 34,
+        "defense": 49,
+        "hpRegen": 1.2,
+        "attackSpeed": 0.06,
+        "moveSpeed": 3.5
+      },
+      "growth": {
+        "maxHp": 73,
+        "attackPower": 5,
+        "defense": 2.8,
+        "hpRegen": 0.088,
+        "attackSpeed": 0
+      },
+      "image": "images/characters/Meissa.png",
+      "adaptiveStatByMastery": {
+        "Bow": "attackPower"
       }
     }
   }
