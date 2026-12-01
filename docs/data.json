@@ -1,7 +1,7 @@
 {
   "meta": {
-    "patchVersion": "13.2",
-    "generatedAt": "2026-11-30T16:05:42.788Z"
+    "patchVersion": "13.2c",
+    "generatedAt": "2026-12-01T22:10:02.062Z"
   },
   "items": {
     "Kitchen Knife": {
@@ -20848,7 +20848,7 @@
       ],
       "base": {
         "maxHp": 930,
-        "attackPower": 34,
+        "attackPower": 31,
         "defense": 49,
         "hpRegen": 1.2,
         "attackSpeed": 0.06,
