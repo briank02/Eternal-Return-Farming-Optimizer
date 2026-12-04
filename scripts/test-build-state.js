@@ -25,7 +25,8 @@ const context = {
         setItem() {}
     },
     document: {
-        addEventListener() {}
+        addEventListener() {},
+        getElementById() { return null; }
     }
 };
 
@@ -122,6 +123,50 @@ assert.deepEqual(getSharedSnapshotFromLocation({ hash: new URL(shareLinkFixture)
 assert.equal(resolveShareReference({ n: 'Old Name', c: 42 }, {
     'Renamed Item': { code: 42 }
 }), 'Renamed Item', 'Stable API codes survive an item rename');
+assert.equal(resolveShareReference({ n: 'constructor' }, {}), null,
+    'Share references only match actual catalog entries');
+
+items = {
+    'Test Epic': { code: 42, type: 'Epic', part: 'Head', components: ['Battery', 'Recipe Material'] },
+    Battery: { type: 'Common' }
+};
+mapData = { Forest: { neighbors: [] } };
+const importedShareFixture = {
+    ...shareSnapshotFixture,
+    c: null,
+    r: {
+        p: ['constructor', 'Forest'],
+        d: ['Battery', 'Recipe Material', 'Battery', 'Unknown Material', 'constructor', 42],
+        t: 3
+    }
+};
+const importedShareLink = new URL(createShareLink(importedShareFixture, 'https://example.com/app/'));
+const importedRoute = restoreSharedBuildFromUrl(importedShareLink).route;
+assert.deepEqual(importedRoute.path, ['Forest'], 'Only actual map zones are restored');
+assert.deepEqual(importedRoute.variantItems, ['Test Epic'], 'Valid build items still restore by code');
+assert.deepEqual(importedRoute.drones, ['Battery', 'Recipe Material', 'Battery'],
+    'Known catalog and recipe materials keep their order and quantities while unknown entries are discarded');
+
+const materialText = { dataset: { index: '0' } };
+const routeOutput = {
+    classList: { remove() {} },
+    querySelector() { return null; },
+    querySelectorAll(selector) { return selector === '.route-drone-materials' ? [materialText] : []; }
+};
+displayResults([importedRoute], routeOutput);
+const expectedMaterialText = 'Battery ×2, Recipe Material';
+assert.equal(materialText.textContent, expectedMaterialText,
+    'Route quantities are assigned as text');
+assert.equal(routeOutput.innerHTML.includes(expectedMaterialText), false,
+    'The HTML template does not include the formatted material list');
+
+earlyBuild.clear();
+generatedRoutes = [];
+restoredSharedBuild = null;
+charLevel = 1;
+items = {};
+mapData = {};
+
 assert.equal(formatStatValue('moveSpeed', { flat: 0.1, percent: 0.05, baseFlat: 3.5 }), '5% + 0.10',
     'Share/export movement speed values never render as [object Object]');
 assert.equal(getShareStatLabel('attackPower'), 'Attack Power',

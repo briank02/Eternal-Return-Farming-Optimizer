@@ -134,7 +134,7 @@ const DICT = {
         viewMap: "View Map",
         routeMap: "Route Map",
         closeRouteMap: "Close route map",
-        needDrone: "Need Drone: <strong>",
+        needDrone: "Need Drone:",
         noDrone: "No Drone Needed",
         buildVariant: "Build Variant:",
         searchCharPlaceholder: "Search...",
@@ -203,7 +203,7 @@ const DICT = {
         topRoutes: "<h3>최적화 루트 TOP: <span style='font-size:0.6em; font-weight:normal; color:var(--text-muted);'>(*: 하이퍼루프 필요 X)</span></h3>",
         showMoreRoutes: "루트 더 보기",
         showFewerRoutes: "루트 접기",
-        needDrone: "드론 필요: <strong>",
+        needDrone: "드론 필요:",
         noDrone: "드론 필요 없음",
         buildVariant: "빌드 변형:",
         searchCharPlaceholder: "실험체 검색...",
@@ -4710,8 +4710,8 @@ function displayResults(routes, container) {
         else if(r.tier === 5) tierLabel = `<span style="background:#f39c12; color:white; padding:3px 8px; border-radius:4px; font-size:0.75em; margin-right:5px;">2Z / 1D</span>`;
         else if(r.tier === 6) tierLabel = `<span style="background:#2980b9; color:white; padding:3px 8px; border-radius:4px; font-size:0.75em; margin-right:5px;">3Z / 0D</span>`;
 
-        let droneHtml = r.drones.length > 0 
-            ? `<span style="color:#e74c3c;">${t('needDrone')}${formatMaterialCountList(r.drones)}</strong></span>`
+        const droneHtml = r.drones.length > 0
+            ? `<span style="color:#e74c3c;">${t('needDrone')} <strong class="route-drone-materials" data-index="${index}"></strong></span>`
             : `<span style="color:#27ae60;">${t('noDrone')}</span>`;
 
         // Create a summary of the variant (Build) used for this route
@@ -4742,7 +4742,7 @@ function displayResults(routes, container) {
             <div style="display:flex; justify-content:space-between; align-items:center;">
                 <div style="font-size: 1.1rem; color:var(--text-main);">
                     ${tierLabel} 
-                    <strong>${formattedPath.join(" ➔ ")}</strong>
+                    <strong>${escapeAttribute(formattedPath.join(" ➔ "))}</strong>
                 </div>
             </div>
             
@@ -4760,6 +4760,9 @@ function displayResults(routes, container) {
     
     container.classList.remove('routes-expanded');
     container.innerHTML = html;
+    container.querySelectorAll('.route-drone-materials').forEach(materials => {
+        materials.textContent = formatMaterialCountList(topRoutes[Number(materials.dataset.index)].drones);
+    });
     applyItemImageFallbacks(container);
 
     const showMoreButton = container.querySelector('.route-show-more');

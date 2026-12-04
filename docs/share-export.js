@@ -28,7 +28,7 @@ function resolveShareReference(reference, collection) {
         const codeMatch = Object.entries(collection).find(([, entry]) => String(entry.code) === code);
         if (codeMatch) return codeMatch[0];
     }
-    return typeof reference.n === 'string' && collection[reference.n] ? reference.n : null;
+    return typeof reference.n === 'string' && Object.hasOwn(collection, reference.n) ? reference.n : null;
 }
 
 function createShareSnapshot(route = null) {
@@ -141,11 +141,16 @@ function restoreSharedBuildFromUrl(locationLike = window.location) {
 
     let route = null;
     if (snapshot.m === BUILD_TYPES.EARLY && snapshot.r) {
-        const path = snapshot.r.p.filter(zone => typeof zone === 'string' && mapData[zone]);
+        const path = snapshot.r.p.filter(zone => typeof zone === 'string' && Object.hasOwn(mapData, zone));
         if (path.length > 0) {
+            // Some route materials are listed in recipes but have no standalone item entry.
+            const recipeMaterials = new Set(getRequiredEarlyRouteMaterials(resolvedItems));
+            const drones = (snapshot.r.d || []).filter(material =>
+                typeof material === 'string' && (Object.hasOwn(items, material) || recipeMaterials.has(material))
+            );
             route = {
                 path,
-                drones: (snapshot.r.d || []).filter(material => typeof material === 'string'),
+                drones,
                 tier: Math.max(1, Math.min(6, Number(snapshot.r.t) || 6)),
                 variantItems: sortItemsByBuildSlot(resolvedItems)
             };
