@@ -1,7 +1,7 @@
 {
   "meta": {
-    "patchVersion": "13.2c",
-    "generatedAt": "2026-12-01T22:10:02.062Z"
+    "patchVersion": "13.3",
+    "generatedAt": "2026-12-10T03:21:08.655Z"
   },
   "items": {
     "Kitchen Knife": {
@@ -4871,7 +4871,7 @@
       "initialCount": 1,
       "weaponType": "Bow",
       "stats": {
-        "attackPower": 65,
+        "attackPower": 63,
         "attackSpeedRatio": 0.2,
         "cooldownReduction": 10,
         "normalLifeSteal": 0.08
@@ -12866,7 +12866,7 @@
       "weaponType": "",
       "stats": {
         "attackPower": 13,
-        "defense": 18,
+        "defense": 20,
         "attackSpeedRatio": 0.2,
         "lifeSteal": 0.08
       },
@@ -13541,7 +13541,7 @@
       "weaponType": "",
       "stats": {
         "defense": 25,
-        "skillAmp": 10,
+        "skillAmp": 15,
         "attackSpeedRatio": 0.2
       },
       "uniqueStats": {},
@@ -13915,7 +13915,7 @@
       "initialCount": 1,
       "weaponType": "",
       "stats": {
-        "attackPower": 22,
+        "attackPower": 23,
         "maxHp": 150,
         "cooldownReduction": 15
       },
@@ -14507,7 +14507,7 @@
       "weaponType": "",
       "stats": {
         "attackPower": 22,
-        "maxHp": 200,
+        "maxHp": 220,
         "cooldownReduction": 20
       },
       "uniqueStats": {},
@@ -15097,7 +15097,7 @@
       "stats": {
         "defense": 10,
         "skillAmp": 77,
-        "maxHp": 230,
+        "maxHp": 250,
         "cooldownReduction": 15
       },
       "uniqueStats": {},
@@ -16010,7 +16010,7 @@
       "initialCount": 1,
       "weaponType": "",
       "stats": {
-        "attackPower": 25,
+        "attackPower": 24,
         "cooldownReduction": 10,
         "moveSpeed": 0.25
       },
@@ -19625,7 +19625,7 @@
       "base": {
         "maxHp": 980,
         "attackPower": 30,
-        "defense": 50,
+        "defense": 52,
         "hpRegen": 2.25,
         "attackSpeed": 0.13,
         "moveSpeed": 3.55
@@ -20121,7 +20121,7 @@
       "base": {
         "maxHp": 930,
         "attackPower": 30,
-        "defense": 52,
+        "defense": 54,
         "hpRegen": 1.5,
         "attackSpeed": 0.12,
         "moveSpeed": 3.5
@@ -20595,7 +20595,7 @@
         "moveSpeed": 3.5
       },
       "growth": {
-        "maxHp": 88,
+        "maxHp": 91,
         "attackPower": 4.6,
         "defense": 3,
         "hpRegen": 0.06,
