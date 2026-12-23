@@ -1,7 +1,7 @@
 {
   "meta": {
-    "patchVersion": "13.3",
-    "generatedAt": "2026-12-10T03:21:08.655Z"
+    "patchVersion": "13.4",
+    "generatedAt": "2026-12-23T02:25:36.053Z"
   },
   "items": {
     "Kitchen Knife": {
@@ -195,7 +195,7 @@
       "initialCount": 1,
       "weaponType": "OneHandSword",
       "stats": {
-        "attackPower": 54,
+        "attackPower": 55,
         "attackSpeedRatio": 0.25
       },
       "uniqueStats": {},
@@ -1038,7 +1038,8 @@
       "weaponType": "DualSword",
       "stats": {
         "attackPower": 30,
-        "skillAmp": 82
+        "skillAmp": 78,
+        "maxHp": 80
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -1344,7 +1345,7 @@
       "stats": {
         "attackPower": 34,
         "skillAmp": 75,
-        "maxHp": 80
+        "maxHp": 100
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -1550,7 +1551,7 @@
       "stats": {
         "attackPower": 40,
         "skillAmp": 90,
-        "maxHp": 120
+        "maxHp": 150
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -2279,7 +2280,7 @@
       "weaponType": "Spear",
       "stats": {
         "attackPower": 82,
-        "maxHp": 120
+        "maxHp": 150
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -2805,7 +2806,7 @@
       "weaponType": "Whip",
       "stats": {
         "attackPower": 40,
-        "skillAmp": 68,
+        "skillAmp": 71,
         "cooldownReduction": 10
       },
       "uniqueStats": {},
@@ -2857,7 +2858,7 @@
       "weaponType": "Whip",
       "stats": {
         "attackPower": 40,
-        "skillAmp": 82,
+        "skillAmp": 84,
         "moveSpeedRatio": 0.02
       },
       "uniqueStats": {},
@@ -2985,7 +2986,7 @@
       "weaponType": "Whip",
       "stats": {
         "attackPower": 45,
-        "skillAmp": 84,
+        "skillAmp": 86,
         "cooldownReduction": 15,
         "moveSpeedRatio": 0.02
       },
@@ -3234,8 +3235,8 @@
       "initialCount": 1,
       "weaponType": "Glove",
       "stats": {
-        "attackPower": 63,
-        "maxHp": 100,
+        "attackPower": 65,
+        "maxHp": 120,
         "moveSpeedRatio": 0.02
       },
       "uniqueStats": {},
@@ -3259,7 +3260,7 @@
       "weaponType": "Glove",
       "stats": {
         "attackPower": 32,
-        "skillAmp": 64,
+        "skillAmp": 66,
         "cooldownReduction": 15
       },
       "uniqueStats": {},
@@ -3736,7 +3737,7 @@
       "initialCount": 1,
       "weaponType": "Tonfa",
       "stats": {
-        "attackPower": 60,
+        "attackPower": 62,
         "defense": 8,
         "attackSpeedRatio": 0.4,
         "cooldownReduction": 10
@@ -4001,7 +4002,7 @@
       "weaponType": "HighAngleFire",
       "stats": {
         "attackPower": 76,
-        "attackSpeedRatio": 0.25
+        "attackSpeedRatio": 0.3
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -4130,7 +4131,7 @@
       "weaponType": "HighAngleFire",
       "stats": {
         "attackPower": 40,
-        "skillAmp": 94
+        "skillAmp": 96
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -4156,7 +4157,7 @@
       "weaponType": "HighAngleFire",
       "stats": {
         "attackPower": 33,
-        "skillAmp": 68,
+        "skillAmp": 70,
         "attackSpeedRatio": 0.2
       },
       "uniqueStats": {},
@@ -4508,7 +4509,7 @@
       "weaponType": "DirectFire",
       "stats": {
         "attackPower": 30,
-        "skillAmp": 66,
+        "skillAmp": 68,
         "cooldownReduction": 10
       },
       "uniqueStats": {},
@@ -4926,7 +4927,7 @@
       "weaponType": "Bow",
       "stats": {
         "attackPower": 72,
-        "attackSpeedRatio": 0.3,
+        "attackSpeedRatio": 0.35,
         "moveSpeedRatio": 0.02
       },
       "uniqueStats": {},
@@ -5601,7 +5602,7 @@
       "weaponType": "Pistol",
       "stats": {
         "attackPower": 75,
-        "attackSpeedRatio": 0.3,
+        "attackSpeedRatio": 0.35,
         "cooldownReduction": 10
       },
       "uniqueStats": {},
@@ -5650,7 +5651,7 @@
       "weaponType": "Pistol",
       "stats": {
         "attackPower": 66,
-        "attackSpeedRatio": 0.3
+        "attackSpeedRatio": 0.25
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -5911,7 +5912,7 @@
       "stats": {
         "attackPower": 75,
         "attackSpeedRatio": 0.25,
-        "normalLifeSteal": 0.08
+        "normalLifeSteal": 0.1
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -6040,7 +6041,7 @@
       "weaponType": "AssaultRifle",
       "stats": {
         "attackPower": 35,
-        "skillAmp": 82,
+        "skillAmp": 84,
         "attackSpeedRatio": 0.25
       },
       "uniqueStats": {},
@@ -6565,7 +6566,7 @@
       "weaponType": "Nunchaku",
       "stats": {
         "attackPower": 38,
-        "skillAmp": 85
+        "skillAmp": 82
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -6609,7 +6610,7 @@
       "weaponType": "Nunchaku",
       "stats": {
         "attackPower": 35,
-        "skillAmp": 68,
+        "skillAmp": 70,
         "cooldownReduction": 10
       },
       "uniqueStats": {},
@@ -6693,7 +6694,7 @@
       "weaponType": "Nunchaku",
       "stats": {
         "attackPower": 56,
-        "attackSpeedRatio": 0.15,
+        "attackSpeedRatio": 0.2,
         "criticalStrikeChance": 0.25
       },
       "uniqueStats": {},
@@ -6746,7 +6747,7 @@
       "weaponType": "Nunchaku",
       "stats": {
         "attackPower": 38,
-        "skillAmp": 86,
+        "skillAmp": 88,
         "cooldownReduction": 15
       },
       "uniqueStats": {},
@@ -6909,7 +6910,7 @@
       "weaponType": "Rapier",
       "stats": {
         "attackPower": 25,
-        "skillAmp": 71,
+        "skillAmp": 73,
         "cooldownReduction": 10
       },
       "uniqueStats": {},
@@ -7014,7 +7015,7 @@
       "initialCount": 1,
       "weaponType": "Rapier",
       "stats": {
-        "attackPower": 62,
+        "attackPower": 64,
         "criticalStrikeChance": 0.22,
         "criticalStrikeDamage": 0.09
       },
@@ -7123,7 +7124,7 @@
       "weaponType": "Rapier",
       "stats": {
         "attackPower": 57,
-        "maxHp": 120,
+        "maxHp": 150,
         "attackSpeedRatio": 0.3
       },
       "uniqueStats": {},
@@ -7173,7 +7174,7 @@
       "initialCount": 1,
       "weaponType": "Rapier",
       "stats": {
-        "attackPower": 8,
+        "attackPower": 10,
         "adaptiveForce": 58,
         "attackSpeedRatio": 0.3,
         "criticalStrikeDamage": 0.12,
@@ -7199,7 +7200,7 @@
       "weaponType": "Rapier",
       "stats": {
         "attackPower": 60,
-        "maxHp": 150,
+        "maxHp": 180,
         "attackSpeedRatio": 0.3
       },
       "uniqueStats": {},
@@ -7600,8 +7601,8 @@
       "initialCount": 1,
       "weaponType": "Guitar",
       "stats": {
-        "attackPower": 64,
-        "attackSpeedRatio": 0.4
+        "attackPower": 65,
+        "attackSpeedRatio": 0.42
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -7834,7 +7835,7 @@
       "initialCount": 1,
       "weaponType": "Camera",
       "stats": {
-        "attackPower": 58,
+        "attackPower": 61,
         "attackSpeedRatio": 0.2,
         "cooldownReduction": 15,
         "sightRange": 1
@@ -7994,7 +7995,7 @@
       "initialCount": 1,
       "weaponType": "Camera",
       "stats": {
-        "attackPower": 72,
+        "attackPower": 74,
         "attackSpeedRatio": 0.4,
         "cooldownReduction": 15,
         "sightRange": 1
@@ -8235,7 +8236,7 @@
       "stats": {
         "attackPower": 25,
         "skillAmp": 66,
-        "maxHp": 70,
+        "maxHp": 100,
         "cooldownReduction": 10
       },
       "uniqueStats": {},
@@ -8313,7 +8314,7 @@
       "weaponType": "Arcana",
       "stats": {
         "attackPower": 40,
-        "skillAmp": 97
+        "skillAmp": 100
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -9756,7 +9757,7 @@
       "initialCount": 1,
       "weaponType": "Rapier",
       "stats": {
-        "attackPower": 64,
+        "attackPower": 66,
         "attackSpeedRatio": 0.3,
         "criticalStrikeChance": 0.2,
         "criticalStrikeDamage": 0.1,
@@ -11069,7 +11070,7 @@
       "weaponType": "",
       "stats": {
         "skillAmp": 82,
-        "cooldownReduction": 15
+        "cooldownReduction": 10
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -11375,7 +11376,7 @@
       "weaponType": "",
       "stats": {
         "attackPower": 25,
-        "maxHp": 150,
+        "maxHp": 180,
         "attackSpeedRatio": 0.25,
         "cooldownReduction": 15
       },
@@ -11549,7 +11550,7 @@
       },
       "uniqueStats": {},
       "statsByLv": {
-        "maxHp": 17
+        "maxHp": 18
       },
       "components": [
         "Binoculars",
@@ -12350,7 +12351,7 @@
       "initialCount": 1,
       "weaponType": "",
       "stats": {
-        "defense": 28,
+        "defense": 30,
         "cooldownReduction": 10
       },
       "uniqueStats": {},
@@ -12432,7 +12433,7 @@
       "weaponType": "",
       "stats": {
         "attackPower": 10,
-        "defense": 12,
+        "defense": 14,
         "attackSpeedRatio": 0.15,
         "cooldownReduction": 10
       },
@@ -13013,7 +13014,7 @@
       "weaponType": "",
       "stats": {
         "attackPower": 10,
-        "defense": 20,
+        "defense": 22,
         "attackSpeedRatio": 0.42
       },
       "uniqueStats": {},
@@ -13330,7 +13331,7 @@
       "weaponType": "",
       "stats": {
         "attackPower": 15,
-        "defense": 20,
+        "defense": 22,
         "attackSpeedRatio": 0.3,
         "ultCooldownReduction": 20
       },
@@ -13485,7 +13486,7 @@
       "stats": {
         "defense": 25,
         "maxHp": 200,
-        "cooldownReduction": 15
+        "cooldownReduction": 10
       },
       "uniqueStats": {},
       "statsByLv": {
@@ -13541,7 +13542,7 @@
       "weaponType": "",
       "stats": {
         "defense": 25,
-        "skillAmp": 15,
+        "skillAmp": 18,
         "attackSpeedRatio": 0.2
       },
       "uniqueStats": {},
@@ -14585,9 +14586,9 @@
       "initialCount": 1,
       "weaponType": "",
       "stats": {
-        "attackPower": 35,
+        "attackPower": 33,
         "cooldownReduction": 20,
-        "penetrationDefense": 13
+        "penetrationDefense": 11
       },
       "uniqueStats": {},
       "statsByLv": {},
@@ -15068,7 +15069,7 @@
       "initialCount": 1,
       "weaponType": "",
       "stats": {
-        "attackPower": 16,
+        "attackPower": 18,
         "attackSpeedRatio": 0.3,
         "criticalStrikeChance": 0.35
       },
@@ -16060,7 +16061,7 @@
       "weaponType": "",
       "stats": {
         "skillAmp": 60,
-        "skillAmpRatio": 0.05,
+        "skillAmpRatio": 0.06,
         "moveSpeed": 0.25
       },
       "uniqueStats": {},
@@ -18824,7 +18825,7 @@
       "base": {
         "maxHp": 920,
         "attackPower": 33,
-        "defense": 50,
+        "defense": 52,
         "hpRegen": 0.6,
         "attackSpeed": 0.15,
         "moveSpeed": 3.4999999999999996
@@ -18955,7 +18956,7 @@
         "Whip"
       ],
       "base": {
-        "maxHp": 970,
+        "maxHp": 1020,
         "attackPower": 32,
         "defense": 53,
         "hpRegen": 1.8,
@@ -20829,7 +20830,7 @@
         "moveSpeed": 3.55
       },
       "growth": {
-        "maxHp": 91,
+        "maxHp": 89,
         "attackPower": 4.8,
         "defense": 3.3,
         "hpRegen": 0.12,
